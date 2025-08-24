@@ -1,0 +1,18 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+langchain = "*"
+pypdf = "*"
+langchain-community = "*"
+langchainhub = "*"
+faiss-cpu = "*"
+langchain-ollama = "*"
+langchain-google-genai = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.13"
